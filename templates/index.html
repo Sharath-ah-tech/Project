@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My</title>
+</head>
+<body>
+    <h1>Hello Everybody!</h1>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('index') }}">Index</a>
+    {% block content %}
+    <p>This is our goal</p>
+    {% endblock %}
+</body>
+</html>

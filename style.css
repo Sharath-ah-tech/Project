@@ -1,0 +1,21 @@
+/* Add to static/style.css */
+.card {
+    margin-bottom: 20px;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card-header {
+    font-weight: bold;
+}
+pre {
+    white-space: pre-wrap;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+}
+.progress {
+    height: 20px;
+}
+.progress-bar {
+    transition: width 1s ease-in-out;
+}
